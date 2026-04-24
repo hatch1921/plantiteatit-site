@@ -117,10 +117,12 @@
     }
 
     .hero-left {
-      padding: 140px 64px 80px 80px;
+      padding: 0 64px 0 80px;
       display: flex;
       flex-direction: column;
       justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
     }
 
     .hero-eyebrow {
@@ -138,6 +140,8 @@
       margin-bottom: 28px;
       opacity: 0;
       animation: fadeUp 0.6s 0.2s forwards;
+      align-self: flex-start;
+      width: auto;
     }
 
     .hero-eyebrow::before {
